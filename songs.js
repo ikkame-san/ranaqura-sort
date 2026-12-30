@@ -597,5 +597,24 @@ export const SONGS = [
       "type": "ライブ映像",
       "source": "https://www.youtube.com/watch?v=YXyzvpAjAB8"
     }
+  },
+  {
+    "id": "s-3abe0c733c95a85c",
+    "title": "オオヱドインパクト",
+    "date": "2023-02-26",
+    "dateKind": "live",
+    "release": "ピコリモード時代のライブ曲（音源未確認）",
+    "sources": [
+      {
+        "title": "ピコリモード デビューライブ セットリスト",
+        "url": "https://idoldd.com/mylive",
+        "date": "2023-02-26"
+      },
+      {
+        "title": "ピコリモード 体験版Final セットリスト",
+        "url": "https://note.com/tacomarinade/n/n41183abeaed8",
+        "date": "2023-06-10"
+      }
+    ]
   }
 ];
